@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Normaldi - Support</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 { color: #333; font-size: 1.8em; margin-bottom: 10px; }
+        h2 { color: #333; margin: 30px 0 15px; font-size: 1.3em; }
+        p { color: #555; margin-bottom: 15px; }
+        ul { margin-left: 20px; color: #555; margin-bottom: 15px; }
+        li { margin-bottom: 8px; }
+        .subtitle { color: #666; font-size: 1.1em; margin-bottom: 30px; }
+        .faq-q { font-weight: 600; color: #333; margin-top: 20px; }
+        .contact { background: #f8f9fa; padding: 20px; border-radius: 10px; margin-top: 30px; }
+        .contact a { color: #2c5364; text-decoration: none; }
+        .contact a:hover { text-decoration: underline; }
+        .lufs-table { width: 100%; border-collapse: collapse; margin-bottom: 15px; }
+        .lufs-table th, .lufs-table td { padding: 8px 12px; text-align: left; border-bottom: 1px solid #eee; }
+        .lufs-table th { color: #333; font-size: 0.9em; }
+        .lufs-table td { color: #555; }
+        footer { text-align: center; margin-top: 30px; padding-top: 20px; border-top: 2px solid #f0f0f0; color: #999; font-size: 0.9em; }
+        footer a { color: #999; text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Normaldi</h1>
+        <p class="subtitle">Normalize audio loudness for streaming platforms — drag, drop, done.</p>
+
+        <h2>About</h2>
+        <p>Tracks from Suno AI, GarageBand, or other sources often come out quieter than streaming platform standards. Normaldi brings them up to the right loudness so your music sounds as loud as everyone else's — without clipping or over-compressing.</p>
+
+        <h2>Features</h2>
+        <ul>
+            <li><strong>Drag & drop</strong> — drop WAV, MP3, AIFF, or FLAC files into the app</li>
+            <li><strong>LUFS measurement</strong> — see the current loudness of each file (ITU-R BS.1770 standard)</li>
+            <li><strong>One-click normalize</strong> — bring files to your target loudness instantly</li>
+            <li><strong>True peak limiting</strong> — prevents clipping at -1 dBTP</li>
+            <li><strong>Batch processing</strong> — normalize multiple files at once</li>
+            <li><strong>Preserves dynamics</strong> — clean gain adjustment, no compression</li>
+            <li><strong>Remembers settings</strong> — output folder and target LUFS persist between sessions</li>
+            <li><strong>100% on-device</strong> — your audio never leaves your Mac</li>
+        </ul>
+
+        <h2>Supported Targets</h2>
+        <table class="lufs-table">
+            <tr><th>Platform</th><th>Target</th></tr>
+            <tr><td>Spotify / YouTube Music / Tidal</td><td>-14 LUFS</td></tr>
+            <tr><td>Deezer</td><td>-15 LUFS</td></tr>
+            <tr><td>Apple Music</td><td>-16 LUFS</td></tr>
+            <tr><td>Custom</td><td>Any value you set</td></tr>
+        </table>
+
+        <h2>How to Use</h2>
+        <ul>
+            <li>Drag audio files into the app (or click to browse)</li>
+            <li>Choose your target loudness from the dropdown</li>
+            <li>Click "Normalize & Export"</li>
+            <li>Pick an output folder — normalized files are saved with a timestamp suffix</li>
+        </ul>
+
+        <h2>FAQ</h2>
+
+        <p class="faq-q">Will it overwrite my original files?</p>
+        <p>No. Normaldi always creates a new file with a timestamp suffix (e.g. <code>song_norm_20260317_1315.wav</code>). Your originals are never modified.</p>
+
+        <p class="faq-q">How accurate is the normalization?</p>
+        <p>Normaldi uses ITU-R BS.1770 K-weighted loudness measurement — the same broadcast standard used by streaming platforms. Typical accuracy is within 0.1 LUFS of the target.</p>
+
+        <p class="faq-q">Is my data safe?</p>
+        <p>Yes. All audio processing happens entirely on your Mac. No files are uploaded anywhere. The app does not collect any personal data.</p>
+
+        <div class="contact">
+            <h2>Contact & Support</h2>
+            <p>If you have any questions, issues, or feature requests, please open an issue on GitHub:</p>
+            <p><a href="https://github.com/4id-me/normaldi_support/issues">Report an issue</a></p>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 4id &middot; <a href="privacy.html">Privacy Policy</a></p>
+        </footer>
+    </div>
+</body>
+</html>
